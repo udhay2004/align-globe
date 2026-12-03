@@ -60,11 +60,42 @@ document.querySelectorAll('.faq details').forEach(d => {
   });
 });
 
-// Lead forms — TODO: connect to an email service / CRM once the domain is live.
+// Lead forms -> emailed to the inbox below via FormSubmit (formsubmit.co).
+// The first submission sends a one-time activation email to this address; click the link in it to start receiving enquiries.
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/sonali@alignglobe.com';
 document.querySelectorAll('.lead-form').forEach(f => {
-  f.addEventListener('submit', e => {
+  const btn = f.querySelector('button[type=submit]');
+  const ok = f.querySelector('.form-ok'), err = f.querySelector('.form-err');
+  const label = btn.innerHTML;
+  f.addEventListener('submit', async e => {
     e.preventDefault();
-    f.querySelector('.form-ok').style.display = 'block';
-    f.reset();
+    const data = Object.fromEntries(new FormData(f));
+    if (data._honey) return;               // spam bot filled the hidden field
+    delete data._honey;
+    ok.style.display = err.style.display = 'none';
+    btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: `New enquiry from ${data.name || 'website'} – Align Globe`,
+          _template: 'table',
+          _replyto: data.email,
+          'Form': f.dataset.form,
+          ...data,
+          'Page': location.href
+        })
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || String(out.success) === 'false') throw new Error(out.message || res.status);
+      ok.style.display = 'block';
+      f.reset();
+    } catch (x) {
+      console.error('Form send failed:', x);
+      err.style.display = 'block';
+    } finally {
+      btn.disabled = false; btn.innerHTML = label;
+    }
   });
 });

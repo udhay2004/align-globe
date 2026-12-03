@@ -368,3 +368,9 @@ h1,h2,.stat b,.plan .amt,.step .num,.region h4 span,.route .big{font-variant-num
 .bridge .tiny{fill:#8fa6cc;font:500 10.5px Poppins,sans-serif;text-anchor:middle;letter-spacing:.06em}
 @media (max-width:1100px){.foot-grid{grid-template-columns:1fr 1fr 1fr}.foot-brand{grid-column:1/-1}}
 @media (max-width:720px){.deco-globe{opacity:.05}.foot-grid{grid-template-columns:1fr}}
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-err{display:none;background:#fdf0f0;color:#a12b2b;padding:12px;border-radius:6px;font-size:.86rem;margin-top:12px;text-align:center}
+.form-err a{text-decoration:underline}
+.lead-form{position:relative}
+.btn:disabled{opacity:.7;cursor:wait}

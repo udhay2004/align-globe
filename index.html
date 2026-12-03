@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -106,7 +106,8 @@
     <div class="hero-card h-anim" style="--d:.35s">
       <h3>Where would you like to set up?</h3>
       <p>Share a few details and receive a written plan with costs and timelines.</p>
-      <form class="lead-form">
+      <form class="lead-form" data-form="Hero – Free plan request">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
         <div class="row2">
           <div class="field"><label>Mobile</label><input name="phone" type="tel" required placeholder="+91"></div>
@@ -116,6 +117,7 @@
         </div>
         <div class="field"><label>Work email</label><input name="email" type="email" required placeholder="you@company.com"></div>
         <button class="btn btn-navy" type="submit">Request free plan <svg class="i"><use href="#i-arrow"/></svg></button>
+        <div class="form-err">Sorry, something went wrong. Please email <a href="mailto:sonali@alignglobe.com">sonali@alignglobe.com</a> or call +91 77383 29480.</div>
         <div class="form-ok">Thank you. Our team will contact you within 4 working hours.</div>
         <p class="form-note">Your details stay confidential. Reply within 4 working hours.</p>
       </form>
@@ -350,7 +352,8 @@
         <div><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><div><b>Hours</b><span>Monday – Saturday, 10:00 – 19:00 IST</span></div></div>
       </div>
     </div>
-    <form class="lead-form reveal-r">
+    <form class="lead-form reveal-r" data-form="Contact – Consultation request">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <h3>Request a consultation</h3>
       <div class="row2">
         <div class="field"><label>Full name</label><input name="name" required></div>
@@ -363,7 +366,8 @@
       </div>
       <div class="field"><label>Message</label><textarea name="message" rows="4" placeholder="Tell us briefly about your business"></textarea></div>
       <button class="btn btn-gold" type="submit">Send enquiry <svg class="i"><use href="#i-arrow"/></svg></button>
-      <div class="form-ok">Thank you. Our team will contact you within 4 working hours.</div>
+      <div class="form-err">Sorry, something went wrong. Please email <a href="mailto:sonali@alignglobe.com">sonali@alignglobe.com</a> or call +91 77383 29480.</div>
+        <div class="form-ok">Thank you. Our team will contact you within 4 working hours.</div>
     </form>
   </div>
 </section>
@@ -386,6 +390,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
