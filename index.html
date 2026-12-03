@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -39,14 +39,16 @@
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></symbol>
   <symbol id="i-rupee" viewBox="0 0 24 24"><path d="M7 4h10M7 8h10M7 4h3a4 4 0 0 1 0 8H7l7 8"/></symbol>
+  <symbol id="art-globe" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width=".7"><circle cx="100" cy="100" r="98"/><ellipse cx="100" cy="100" rx="98" ry="36"/><ellipse cx="100" cy="100" rx="98" ry="70"/><ellipse cx="100" cy="100" rx="36" ry="98"/><ellipse cx="100" cy="100" rx="70" ry="98"/><path d="M2 100h196M100 2v196"/></g></symbol>
+  <symbol id="art-routes" viewBox="0 0 600 220"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path class="arc" d="M60 170 Q 180 20 330 120"/><path class="arc" d="M330 120 Q 430 30 540 90"/><path class="arc" d="M60 170 Q 300 230 540 90"/><path class="arc" d="M150 60 Q 240 0 330 120"/><path class="arc" d="M330 120 Q 420 200 500 180"/></g><g fill="currentColor"><circle cx="60" cy="170" r="5"/><circle cx="330" cy="120" r="6"/><circle cx="540" cy="90" r="5"/><circle cx="150" cy="60" r="4"/><circle cx="500" cy="180" r="4"/></g><g fill="none" stroke="currentColor" opacity=".35"><circle cx="60" cy="170" r="12"/><circle cx="330" cy="120" r="14"/><circle cx="540" cy="90" r="12"/></g></symbol>
 </svg>
 
 <div class="topbar">
   <div class="container">
     <span>Complimentary first-year compliance calendar for India and your new country. <a href="#contact">Request yours</a></span>
     <div class="tb-right">
-      <span><svg class="i"><use href="#i-mail"/></svg>info@alignglobe.com</span>
-      <span><svg class="i"><use href="#i-clock"/></svg>Mon – Sat, 10:00 – 19:00 IST</span>
+      <a href="tel:+917738329480"><svg class="i"><use href="#i-phone"/></svg>+91 77383 29480</a>
+      <a href="mailto:sonali@alignglobe.com"><svg class="i"><use href="#i-mail"/></svg>sonali@alignglobe.com</a>
     </div>
   </div>
 </div>
@@ -90,7 +92,7 @@
     <div>
       <span class="eyebrow h-anim" style="--d:.05s">Your Global Compliance Partner</span>
       <h1 class="h-anim" style="--d:.15s">Expand worldwide with <em>confidence</em>, directly from India</h1>
-      <p class="sub h-anim" style="--d:.3s">We incorporate your company in the USA, UK, UAE, Singapore and 40+ other jurisdictions, complete the RBI and FEMA reporting at home, and keep both sides compliant year after year.</p>
+      <p class="sub h-anim" style="--d:.3s">We can incorporate your company in the USA, UK, UAE, Singapore and 40+ other jurisdictions, complete the RBI and FEMA reporting at home, and keep both sides compliant year after year.</p>
       <div class="hero-actions h-anim" style="--d:.45s">
         <a href="#contact" class="btn btn-gold">Get your free plan <svg class="i"><use href="#i-arrow"/></svg></a>
         <a href="#services" class="btn btn-ghost">Explore services</a>
@@ -145,7 +147,9 @@
 </div>
 
 <!-- SERVICES -->
-<section id="services" style="padding-top:72px">
+<section id="services" class="has-art" style="padding-top:72px">
+  <svg class="deco deco-globe" style="top:40px;right:-140px;width:420px" aria-hidden="true"><use href="#art-globe"/></svg>
+  <svg class="deco deco-globe" style="bottom:-120px;left:-120px;width:300px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container">
     <div class="center section-head reveal">
       <span class="eyebrow">What we do</span>
@@ -166,7 +170,8 @@
 </section>
 
 <!-- COUNTRIES -->
-<section id="countries" class="bg-soft">
+<section id="countries" class="bg-soft has-art">
+  <svg class="deco deco-routes" viewBox="0 0 600 220" aria-hidden="true"><use href="#art-routes"/></svg>
   <div class="container">
     <div class="center section-head reveal">
       <span class="eyebrow">Popular destinations</span>
@@ -194,7 +199,9 @@
 </section>
 
 <!-- ROUTES (gold) -->
-<section class="gold-band">
+<section class="gold-band has-art">
+  <svg class="deco deco-globe gold" style="top:-90px;left:-90px;width:360px" aria-hidden="true"><use href="#art-globe"/></svg>
+  <svg class="deco deco-globe gold" style="bottom:-140px;right:-100px;width:420px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container">
     <div class="center section-head reveal">
       <span class="eyebrow">Investing from India</span>
@@ -221,7 +228,8 @@
 </section>
 
 <!-- PROCESS -->
-<section id="process">
+<section id="process" class="has-art">
+  <svg class="deco deco-routes faint" viewBox="0 0 600 220" style="bottom:20px;top:auto" aria-hidden="true"><use href="#art-routes"/></svg>
   <div class="container">
     <div class="center section-head reveal">
       <span class="eyebrow">How it works</span>
@@ -238,11 +246,28 @@
 </section>
 
 <!-- WHY -->
-<section class="why">
+<section class="why has-art">
+  <svg class="deco deco-globe light" style="top:-160px;right:-160px;width:520px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container why-grid">
     <div class="reveal-l">
-      <span class="eyebrow">Why Align Globe</span>
-      <h2>Two countries. Two sets of filings. One accountable team.</h2>
+      <span class="eyebrow">Why Align Globe?</span>
+      <h2>Two countries. Two sets of filings. <span class="hl">One accountable team.</span></h2>
+      <div class="bridge" aria-hidden="true">
+        <svg viewBox="0 0 520 150">
+          <defs><linearGradient id="bg-line" x1="0" x2="1"><stop offset="0" stop-color="#e3bf5c"/><stop offset=".5" stop-color="#8fb4ff"/><stop offset="1" stop-color="#e3bf5c"/></linearGradient>
+          <clipPath id="c-in"><circle cx="60" cy="70" r="26"/></clipPath><clipPath id="c-ab"><circle cx="460" cy="70" r="26"/></clipPath></defs>
+          <path class="flow" d="M88 70 C 170 10, 200 10, 232 58" stroke="url(#bg-line)"/>
+          <path class="flow" d="M288 58 C 320 10, 350 10, 432 70" stroke="url(#bg-line)"/>
+          <path class="flow rev" d="M88 76 C 170 130, 200 130, 232 84" stroke="url(#bg-line)" opacity=".5"/>
+          <path class="flow rev" d="M288 84 C 320 130, 350 130, 432 76" stroke="url(#bg-line)" opacity=".5"/>
+          <circle cx="60" cy="70" r="34" class="ring"/><image href="https://flagcdn.com/w160/in.png" x="22" y="44" width="76" height="52" clip-path="url(#c-in)" preserveAspectRatio="xMidYMid slice"/>
+          <circle cx="460" cy="70" r="34" class="ring"/><g clip-path="url(#c-ab)"><rect x="434" y="44" width="52" height="52" fill="#123a85"/><use href="#art-globe" x="436" y="46" width="48" height="48" color="#8fb4ff"/></g>
+          <circle cx="260" cy="70" r="40" class="hub"/><circle cx="260" cy="70" r="40" class="pulse"/>
+          <image href="assets/logo-mark.png?v=2" x="234" y="47" width="52" height="44"/>
+          <text x="60" y="132" class="lbl">India</text><text x="260" y="140" class="lbl gold">Align Globe</text><text x="460" y="132" class="lbl">Abroad</text>
+          <text x="160" y="22" class="tiny">RBI · FEMA · ODI</text><text x="360" y="22" class="tiny">Incorporation · Tax</text>
+        </svg>
+      </div>
       <p class="lead">Most providers only manage the foreign side. We cover both, so nothing falls between your overseas obligations and your Indian reporting.</p>
       <div class="why-list">
         <div class="why-item"><svg class="i"><use href="#i-layers"/></svg><h4>End-to-end ownership</h4><p>Formation, FEMA, banking, tax and payroll under one roof.</p></div>
@@ -270,7 +295,8 @@
 </section>
 
 <!-- PRICING -->
-<section id="pricing" class="bg-soft">
+<section id="pricing" class="bg-soft has-art">
+  <svg class="deco deco-globe" style="top:60px;left:-160px;width:440px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container">
     <div class="center section-head reveal">
       <span class="eyebrow">Pricing</span>
@@ -278,17 +304,18 @@
       <p class="lead">Professional fees shown below. Government and third-party charges are billed at actuals.</p>
     </div>
     <div class="price-grid">
-      <div class="plan reveal" style="--d:0s"><h3>UK Private Ltd</h3><small>Companies House</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>25,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>Incorporation &amp; certificate</li><li><svg class="i"><use href="#i-check"/></svg>Registered office (1 year)</li><li><svg class="i"><use href="#i-check"/></svg>Share certificates</li><li><svg class="i"><use href="#i-check"/></svg>HMRC registration</li></ul><a href="#contact" class="btn">Get started</a></div>
+      <div class="plan reveal" style="--d:0s"><h3>UK Private Limited</h3><small>Companies House</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>25,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>Incorporation &amp; certificate</li><li><svg class="i"><use href="#i-check"/></svg>Registered office (1 year)</li><li><svg class="i"><use href="#i-check"/></svg>Share certificates</li><li><svg class="i"><use href="#i-check"/></svg>HMRC registration</li></ul><a href="#contact" class="btn">Get started</a></div>
       <div class="plan featured reveal" style="--d:.08s"><span class="badge">Most popular</span><h3>US LLC</h3><small>Wyoming / Delaware</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>35,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>State filing &amp; EIN</li><li><svg class="i"><use href="#i-check"/></svg>Registered agent (1 year)</li><li><svg class="i"><use href="#i-check"/></svg>Operating agreement</li><li><svg class="i"><use href="#i-check"/></svg>Bank account support</li></ul><a href="#contact" class="btn">Get started</a></div>
-      <div class="plan reveal" style="--d:.16s"><h3>Delaware C-Corp</h3><small>Investor-ready</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>45,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>Incorporation &amp; EIN</li><li><svg class="i"><use href="#i-check"/></svg>Bylaws &amp; stock issuance</li><li><svg class="i"><use href="#i-check"/></svg>Registered agent (1 year)</li><li><svg class="i"><use href="#i-check"/></svg>83(b) election guidance</li></ul><a href="#contact" class="btn">Get started</a></div>
+      <div class="plan reveal" style="--d:.16s"><h3>Dubai Company</h3><small>Free Zone · Mainland</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>75,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>Trade licence</li><li><svg class="i"><use href="#i-check"/></svg>Establishment card</li><li><svg class="i"><use href="#i-check"/></svg>Investor visa eligibility</li><li><svg class="i"><use href="#i-check"/></svg>Bank account support</li></ul><a href="#contact" class="btn">Get started</a></div>
       <div class="plan reveal" style="--d:.24s"><h3>Singapore Pte Ltd</h3><small>ACRA</small><span class="from">Starting at</span><div class="amt"><sup>₹</sup>45,000</div><ul><li><svg class="i"><use href="#i-check"/></svg>ACRA incorporation</li><li><svg class="i"><use href="#i-check"/></svg>Company secretary</li><li><svg class="i"><use href="#i-check"/></svg>Registered address</li><li><svg class="i"><use href="#i-check"/></svg>Constitution &amp; registers</li></ul><a href="#contact" class="btn">Get started</a></div>
     </div>
-    <p class="price-note reveal">UAE free zone from ₹75,000 &nbsp;·&nbsp; Hong Kong from ₹45,000 &nbsp;·&nbsp; BVI from ₹85,000 &nbsp;·&nbsp; Other jurisdictions quoted on request</p>
+    <p class="price-note reveal">Delaware C-Corp from ₹45,000 &nbsp;·&nbsp; Hong Kong from ₹45,000 &nbsp;·&nbsp; BVI from ₹85,000 &nbsp;·&nbsp; Other jurisdictions quoted on request</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq">
+<section id="faq" class="has-art">
+  <svg class="deco deco-globe" style="bottom:-160px;left:-100px;width:420px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container faq-wrap">
     <div class="reveal-l">
       <span class="eyebrow">FAQs</span>
@@ -308,15 +335,17 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="contact">
+<section id="contact" class="contact has-art">
+  <svg class="deco deco-globe light" style="bottom:-200px;left:-160px;width:520px" aria-hidden="true"><use href="#art-globe"/></svg>
   <div class="container contact-grid">
     <div class="reveal-l">
       <span class="eyebrow">Get in touch</span>
       <h2>Let's plan your global expansion</h2>
       <p class="lead">Share a few details and an advisor will respond within four working hours with a clear plan, costs and timelines.</p>
       <div class="info">
-        <div><div class="ic"><svg class="i"><use href="#i-mail"/></svg></div><div><b>Email</b><span>info@alignglobe.com</span></div></div>
-        <div><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><div><b>Phone / WhatsApp</b><span>+91 00000 00000</span></div></div>
+        <div><div class="ic"><svg class="i"><use href="#i-mail"/></svg></div><div><b>Email</b><a href="mailto:sonali@alignglobe.com">sonali@alignglobe.com</a></div></div>
+        <div><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><div><b>India / WhatsApp</b><a href="tel:+917738329480">+91 77383 29480</a></div></div>
+        <div><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><div><b>USA</b><a href="tel:+13022141717">+1 (302) 214-1717</a></div></div>
         <div><div class="ic"><svg class="i"><use href="#i-pin"/></svg></div><div><b>Offices</b><span>India · USA · UK · Canada</span></div></div>
         <div><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><div><b>Hours</b><span>Monday – Saturday, 10:00 – 19:00 IST</span></div></div>
       </div>
@@ -330,7 +359,7 @@
       <div class="field"><label>Email</label><input name="email" type="email" required></div>
       <div class="row2">
         <div class="field"><label>Target country</label><select name="country"><option>USA</option><option>UK</option><option>UAE</option><option>Singapore</option><option>Canada</option><option>Other</option></select></div>
-        <div class="field"><label>Service needed</label><select name="service"><option>Company Formation</option><option>Yearly Compliance &amp; Accounting</option><option>FEMA / RBI Filings (ODI)</option><option>Bank Account Abroad</option><option>Work Visa / Immigration</option><option>Employer of Record / Payroll</option><option>EXIM, Customs or 3PL</option><option>Other</option></select></div>
+        <div class="field"><label>Service needed</label><select name="service"><option>Company Formation</option><option>Yearly Compliance &amp; Accounting</option><option>FEMA / RBI Filings (ODI)</option><option>Bank Account Abroad</option><option>Virtual Office</option><option>Work Visa / Immigration</option><option>Employer of Record / Payroll</option><option>EXIM, Customs or 3PL</option><option>Other</option></select></div>
       </div>
       <div class="field"><label>Message</label><textarea name="message" rows="4" placeholder="Tell us briefly about your business"></textarea></div>
       <button class="btn btn-gold" type="submit">Send enquiry <svg class="i"><use href="#i-arrow"/></svg></button>
@@ -342,13 +371,14 @@
 <footer>
   <div class="container foot-grid">
     <div class="foot-brand">
-      <a href="#top" class="brand"><img src="assets/logo-mark.png?v=2" alt="Align Globe"><span class="brand-name"><b>ALIGN <span>GLOBE</span></b></span></a>
+      <a href="#top" class="brand"><img src="assets/logo-mark.png?v=2" alt="Align Globe"><span class="brand-name"><b>ALIGN <span>GLOBE</span></b><small>Global Compliance Partner</small></span></a>
       <p>Align Globe helps Indian entrepreneurs and companies incorporate, invest and remain compliant across 47+ jurisdictions.</p>
       <p class="group">A Connect Ventures Group Company</p>
     </div>
     <div><h5>Top countries</h5><ul><li><a href="#countries">United States</a></li><li><a href="#countries">United Kingdom</a></li><li><a href="#countries">UAE</a></li><li><a href="#countries">Singapore</a></li><li><a href="#countries">All jurisdictions</a></li></ul></div>
     <div><h5>Services</h5><ul><li><a href="#services">Company Formation</a></li><li><a href="#services">FEMA &amp; ODI</a></li><li><a href="#services">Accounting &amp; Tax</a></li><li><a href="#services">HR &amp; Payroll</a></li><li><a href="#services">Logistics &amp; Trade</a></li></ul></div>
     <div><h5>Company</h5><ul><li><a href="#process">Our process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+    <div class="foot-contact"><h5>Contact</h5><ul><li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:sonali@alignglobe.com">sonali@alignglobe.com</a></li><li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+917738329480">+91 77383 29480</a></li><li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+13022141717">+1 (302) 214-1717</a></li><li><svg class="i"><use href="#i-clock"/></svg><span>Mon – Sat, 10:00 – 19:00 IST</span></li></ul></div>
   </div>
   <div class="container legal">
     <span>© <span id="yr"></span> Align Globe. All rights reserved.</span>
