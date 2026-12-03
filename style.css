@@ -374,3 +374,39 @@ h1,h2,.stat b,.plan .amt,.step .num,.region h4 span,.route .big{font-variant-num
 .form-err a{text-decoration:underline}
 .lead-form{position:relative}
 .btn:disabled{opacity:.7;cursor:wait}
+
+/* ---------- Section colour variety (same blue & gold family) ---------- */
+.marquee{background:linear-gradient(180deg,#fff,#f1f6ff)}
+.sec-sky{background:linear-gradient(180deg,#f1f6ff 0%,#e4eefc 100%)}
+.sec-sky .card{border-color:#d6e3f7;box-shadow:0 6px 20px -14px rgba(10,37,89,.25)}
+.sec-sky .card .icon{background:#fff}
+
+.sec-royal{background:radial-gradient(circle at 85% 0%,rgba(227,191,92,.18),transparent 40%),linear-gradient(140deg,var(--navy-3) 0%,var(--blue) 55%,#1d56c2 100%);color:#fff}
+.sec-royal h2,.sec-royal .sub-head h3{color:#fff}
+.sec-royal .eyebrow{color:var(--gold-2)}
+.sec-royal .lead{color:#cfdcf5}
+.sec-royal .deco-routes{color:#fff;opacity:.16}
+.sec-royal .country{border-color:transparent;box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
+.sec-royal .country:hover{box-shadow:0 26px 50px -20px rgba(0,0,0,.55)}
+.sec-royal .region{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.sec-royal .region h4{color:#fff;border-color:rgba(255,255,255,.14)}
+.sec-royal .region h4 span{color:var(--gold-2)}
+.sec-royal .region .tags span{border-color:rgba(255,255,255,.22);color:#e3ebfa}
+.sec-royal .region .tags span:hover{background:var(--gold-2);border-color:var(--gold-2);color:var(--navy)}
+
+.sec-white{background:#fff}
+.sec-ice{background:linear-gradient(180deg,#e8effb 0%,#f5f8fe 100%)}
+.sec-ice .plan{border-color:#d9e3f3}
+.sec-cream{background:linear-gradient(180deg,#fdf9ef 0%,#f7eed6 100%)}
+.sec-cream .faq details{border-color:#eadfbf}
+.sec-cream .faq summary .pm{border-color:#dccb98;background:#fff}
+.sec-cream .deco-globe{color:#9a7420;opacity:.1}
+
+/* Highlighted heading */
+.big-h{font-size:clamp(2rem,3.6vw,3rem)}
+.mark{position:relative;display:inline-block;color:var(--gold-2);white-space:nowrap}
+.mark::after{content:"";position:absolute;left:-2%;right:-2%;bottom:-.18em;height:.42em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 C 80 4, 200 2, 297 9' fill='none' stroke='%23e3bf5c' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;
+  transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease) .5s}
+.in .mark::after,.mark.on::after{transform:scaleX(1)}
+@media (max-width:720px){.mark{white-space:normal}}
