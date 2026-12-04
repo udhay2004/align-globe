@@ -73,7 +73,7 @@ header.scrolled .brand img{height:44px}
 .brand-name b{font-weight:800;font-size:1.22rem;letter-spacing:.06em;color:var(--navy)}
 .brand-name b span{color:var(--gold)}
 .brand-name small{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:#4a8fe7;font-weight:600;margin-top:5px}
-.nav ul{display:flex;gap:34px;list-style:none;font-weight:500;font-size:.9rem;white-space:nowrap}
+.nav ul{display:flex;gap:30px;list-style:none;font-weight:500;font-size:.9rem;white-space:nowrap}
 .nav ul a{position:relative;color:var(--navy);padding:6px 0}
 .nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
 .nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
@@ -417,3 +417,17 @@ h1,h2,.stat b,.plan .amt,.step .num,.region h4 span,.route .big{font-variant-num
 .bridge .mid{fill:#e3ecfa;font:600 10.5px Poppins,sans-serif;text-anchor:middle;letter-spacing:.04em;dominant-baseline:middle}
 .bridge .tiny.gold-hl{fill:var(--gold-2);font-weight:700;font-size:12px}
 .foot-brand .brand-name b{font-size:1.35rem}
+
+/* team */
+.sec-team{background:linear-gradient(180deg,#ffffff 0%,#f3f6fc 100%)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;max-width:980px;margin:0 auto}
+.member{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(6,26,64,.35);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.member:hover{transform:translateY(-6px);box-shadow:0 28px 50px -28px rgba(6,26,64,.45)}
+.member .photo{aspect-ratio:4/5;overflow:hidden;background:var(--navy)}
+.member img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;transition:transform .8s var(--ease)}
+.member:hover img{transform:scale(1.04)}
+.member figcaption{padding:20px 22px 22px;text-align:center;border-top:3px solid var(--gold)}
+.member h3{font-size:1.1rem;color:var(--navy);margin-bottom:4px}
+.member figcaption span{font-size:.85rem;color:var(--blue);font-weight:500}
+@media (max-width:860px){.team-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.team-grid{grid-template-columns:1fr;max-width:340px}}
