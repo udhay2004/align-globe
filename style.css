@@ -442,3 +442,22 @@ h1,h2,.stat b,.plan .amt,.step .num,.region h4 span,.route .big{font-variant-num
 .m-tags li{font-size:.72rem;font-weight:600;color:var(--navy);background:#eef3fc;border:1px solid #d8e3f6;border-radius:999px;padding:4px 10px}
 .member figcaption p{font-size:.86rem;line-height:1.7;color:var(--muted);text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0}
 .team-grid{max-width:1140px}
+
+/* team: one full-width horizontal profile per row, alternating sides */
+.team-grid{grid-template-columns:1fr;gap:30px;max-width:1080px}
+.member{flex-direction:row}
+.member:nth-child(even){flex-direction:row-reverse}
+.member .photo{flex:0 0 320px;aspect-ratio:auto;min-height:340px}
+.member figcaption{border-top:0;border-left:4px solid var(--gold);align-items:flex-start;justify-content:center;text-align:left;padding:34px 40px}
+.member:nth-child(even) figcaption{border-left:0;border-right:4px solid var(--gold)}
+.member h3{font-size:1.4rem}
+.member figcaption>span{font-size:.95rem}
+.m-tags{justify-content:flex-start;margin:14px 0 18px}
+.member figcaption p{font-size:.95rem;line-height:1.8}
+@media (max-width:860px){.team-grid{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .team-grid{max-width:460px}
+  .member,.member:nth-child(even){flex-direction:column}
+  .member .photo{flex:none;aspect-ratio:1/1;min-height:0}
+  .member figcaption,.member:nth-child(even) figcaption{border:0;border-top:3px solid var(--gold);padding:24px 22px}
+}
