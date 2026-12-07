@@ -431,3 +431,14 @@ h1,h2,.stat b,.plan .amt,.step .num,.region h4 span,.route .big{font-variant-num
 .member figcaption span{font-size:.85rem;color:var(--blue);font-weight:500}
 @media (max-width:860px){.team-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.team-grid{grid-template-columns:1fr;max-width:340px}}
+
+/* team bios */
+.team-grid{align-items:stretch}
+.member{display:flex;flex-direction:column}
+.member .photo{aspect-ratio:1/1}
+.member figcaption{flex:1;display:flex;flex-direction:column;align-items:center}
+.member figcaption>span{display:block;color:var(--gold);font-weight:600;letter-spacing:.02em}
+.m-tags{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 14px;padding:0}
+.m-tags li{font-size:.72rem;font-weight:600;color:var(--navy);background:#eef3fc;border:1px solid #d8e3f6;border-radius:999px;padding:4px 10px}
+.member figcaption p{font-size:.86rem;line-height:1.7;color:var(--muted);text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0}
+.team-grid{max-width:1140px}
